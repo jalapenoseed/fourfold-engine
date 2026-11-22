@@ -1,0 +1,19 @@
+{
+  "name": "fourfold-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Four-dimensional geometry, kinematics and a Canvas game runtime.",
+  "engines": { "node": ">=24" },
+  "imports": {
+    "#geometry": "./engine/geometry.ts",
+    "#world": "./engine/world.ts",
+    "#renderer": "./engine/renderer.ts",
+    "#relay": "./demo/relay.ts"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs"
+  }
+}
