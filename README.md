@@ -2,6 +2,10 @@
 
 Fourfold is a small TypeScript game engine for four spatial dimensions. An object has a position `[x, y, z, w]`. Two objects at the same XYZ coordinates can pass through each other when their extents along W are disjoint.
 
+**Try the wall experiment.** Start Phase Relay and face the amber wall. Hold **E** until the wall turns dotted, cross it with **D**, then hold **Q** to return to your original W position. In the geometry lab, rotate a tesseract through any of six planes to see how the projection changes.
+
+[Run locally](#run-the-demo) · [Explore the controls](#explore-the-fourth-dimension) · [Build a scene](#build-with-the-engine)
+
 ## Run the demo
 
 With Node.js 24 or newer, run the following from the checkout. The project has no package dependencies.
